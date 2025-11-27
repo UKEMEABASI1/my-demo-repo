@@ -3,3 +3,9 @@ Project 0 – Toolchain Setup and Cloud Introduction
 Objective
 Set up your complete DevOps workspace and complete foundational tasks that introduce cloud, version control,
 infrastructure-as-code, containers, and basic automation.
+
+Upload screensho of the following:
+Pull request
+Git --version
+AWS --version
+Docker --version
